@@ -8,6 +8,8 @@ Check worldview/world view (go for "Worldview")
 
 **Structure/content**
 
+http://roopikarisam.com/2014/09/27/the-race-for-digitality/
+
 **Bibliography (for Anne)**
 
 Correct information for David's and my edited volume for MIT Press (quite a few references to this volume in the bok)
