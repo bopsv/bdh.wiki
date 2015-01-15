@@ -12,7 +12,7 @@ http://edwardvanhoutte.blogspot.se/2014/02/hey-this-is-your-journal-editors-cut.
 
 **Koll av CFP för Digital Humanities-konferensen**
 
-Det här rör också LLC delvis. Det finns en årlig konferens som number heter "Digital Humanities 2014" eller liknande. Den bytte namn till detta under senare delen av 2000-talet (tror jag). I calls for papers/proposals (CFP) anges under lång tid LLC som dit man kan gå får att få veta vad digitial humaniora är/vad konferensen handlar om". Jag skulle vilja veta för vilka år detta skedde. Jag tror fram till 2012 (och inte 2013 och 2014). 
+Det här rör också LLC delvis. Det finns en årlig konferens som number heter "Digital Humanities 2014" eller liknande. Den bytte namn till detta under senare delen av 2000-talet. I calls for papers/proposals (CFP) anges under lång tid LLC som dit man kan gå får att få veta vad digitial humaniora är/vad konferensen handlar om". Jag skulle vilja veta under vilka år detta skedde. Jag tror fram till 2012 (och inte 2013 och 2014). 
 
 Så här brukar skrivningen se ut: "The range of topics covered by digital humanities can also be consulted in the journal of the associations: Literary and Linguistic Computing (LLC), Oxford University Press.". Kolla .tex. http://adho.org/announcements/2012/digital-humanities-2012-call-papers.
 
