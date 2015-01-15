@@ -6,4 +6,9 @@ Från min text: "Another significant journal, Literary and Linguistic Computing 
 
 Jag behöver veta exakt när (dvs vilket nummer av den tryckta tidskriften med månad/år) som namnförändringen genomfördes. Förmodligen är det under 2007 i tryck. Gärna också när det skedde online (tror att det var andra eller tredje numret 2008).
 
+Övriga resurser (mest för mig).
+https://digitalscholarship.wordpress.com/2007/11/30/defining-digital-scholarship-in-the-humanities-ten-fingered-humanists/
+http://edwardvanhoutte.blogspot.se/2014/02/hey-this-is-your-journal-editors-cut.html
+
+
   
